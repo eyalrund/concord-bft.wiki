@@ -12,7 +12,7 @@ Project Concord’s BFT engine obtains significant scaling improvements via thre
 More details about the BFT consensus protocol can be found in the recent paper, “[SBFT: A Scalable Decentralized Trust Infrastructure for Blockchains](https://arxiv.org/pdf/1804.01626.pdf).
 
 ## General Resources
-[Official Site](https://projectconcord.io/) - read about the library, News & Events and community. 
+[Official Site](https://www.vmware.com/products/blockchain.html) - read about the library, News & Events and community. 
 
 ## Community
 
